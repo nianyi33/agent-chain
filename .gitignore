@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Reports (generated at runtime)
+reports/
+output/
+
+# Temp files
+*.tmp
+*.temp
+.cache/
+
+# Claude Code session files
+.claude/sessions/
+.claude/transcripts/
+
+# Allow .gitkeep for empty dirs
+!.gitkeep
